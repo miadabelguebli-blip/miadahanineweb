@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Store — Artisan Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__logo">Sweet Store</a>
+      <nav class="navbar__nav">
+        <a href="#hero">Home</a>
+        <a href="#assortment">Assortment</a>
+        <a href="#about">About</a>
+        <a href="#order">Order</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="navbar__burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Artisan · Handcrafted · Bespoke</p>
+        <h1 class="hero__title">Sweet Store</h1>
+        <p class="hero__sub">turn the cake into art</p>
+        <a href="#assortment" class="btn btn--primary">Choose a Cake</a>
+      </div>
+      <div class="hero__scroll-hint">↓</div>
+    </section>
+
+    <!-- ===== ASSORTMENT ===== -->
+    <section class="assortment section" id="assortment">
+      <div class="container">
+        <h2 class="section__title">Assortment</h2>
+        <p class="section__sub">Every piece baked with intention and soul.</p>
+        <div class="assortment__grid">
+
+          <article class="card">
+            <div class="card__img card__img--cakes">
+              <div class="card__deco card__deco--circle"></div>
+              <div class="card__deco card__deco--ring"></div>
+              <span class="card__tag">Signature</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Cakes</h3>
+              <p class="card__desc">Layered masterpieces dressed in cloud-soft cream.</p>
+              <a href="#order" class="card__link">Explore →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img card__img--baking">
+              <div class="card__deco card__deco--wave"></div>
+              <span class="card__tag">Daily</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Baking</h3>
+              <p class="card__desc">Fresh-from-oven pastries, croissants &amp; breads.</p>
+              <a href="#order" class="card__link">Explore →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img card__img--wedding">
+              <div class="card__deco card__deco--tier"></div>
+              <span class="card__tag">Luxury</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Wedding Cakes</h3>
+              <p class="card__desc">Tiered elegance crafted for your perfect day.</p>
+              <a href="#order" class="card__link">Explore →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img card__img--cupcakes">
+              <div class="card__deco card__deco--dots"></div>
+              <span class="card__tag">Petite</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Cupcakes</h3>
+              <p class="card__desc">Miniature delights topped with swirled perfection.</p>
+              <a href="#order" class="card__link">Explore →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section" id="about">
+      <div class="container about__inner">
+        <div class="about__text">
+          <span class="about__label">Our Story</span>
+          <h2 class="about__title">About</h2>
+          <p>Sweet Store was born from a lifelong love of flour, butter, and the quiet magic that happens inside an oven. We believe every celebration deserves something beautiful — not just to eat, but to remember.</p>
+          <p>Our small team of pastry artists works each morning before dawn, sourcing the finest local ingredients to craft confections that are as pleasing to the eye as they are to the palate.</p>
+          <p>From intimate birthday cakes to grand wedding centrepieces, we treat every order as a one-of-a-kind commission.</p>
+          <a href="#contact" class="btn btn--outline">Get in Touch</a>
+        </div>
+        <div class="about__gallery">
+          <div class="gallery__box gallery__box--tall gallery__box--1"></div>
+          <div class="gallery__box gallery__box--2"></div>
+          <div class="gallery__box gallery__box--3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURE BANNER ===== -->
+    <section class="banner" id="order">
+      <div class="banner__inner">
+        <p class="banner__eyebrow">Made to Order</p>
+        <h2 class="banner__title">A cake made just for you.</h2>
+        <p class="banner__body">Tell us your vision — flavour, aesthetic, occasion — and we'll transform it into an edible work of art. Every detail matters, every crumb counts.</p>
+        <a href="#contact" class="btn btn--light">Start Your Order</a>
+      </div>
+    </section>
+
+    <!-- ===== DELIVERY ===== -->
+    <section class="delivery section" id="delivery">
+      <div class="container">
+        <h2 class="section__title">Delivery</h2>
+        <p class="section__sub">We bring sweetness to your door.</p>
+        <div class="delivery__grid">
+          <div class="delivery__card">
+            <div class="delivery__icon del-icon--1"></div>
+            <h3>Same-Day</h3>
+            <p>Order before noon and receive your cake by evening — perfect for last-minute occasions.</p>
+          </div>
+          <div class="delivery__card">
+            <div class="delivery__icon del-icon--2"></div>
+            <h3>Scheduled</h3>
+            <p>Choose your preferred date and time window up to 30 days in advance.</p>
+          </div>
+          <div class="delivery__card">
+            <div class="delivery__icon del-icon--3"></div>
+            <h3>Citywide</h3>
+            <p>We deliver across the entire city with careful, temperature-controlled packaging.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section__title">Contact Us</h2>
+        <p class="section__sub">We'd love to hear from you.</p>
+        <div class="contact__inner">
+          <div class="contact__gallery">
+            <div class="cgallery__row">
+              <div class="cgallery__box cgallery__box--1"></div>
+              <div class="cgallery__box cgallery__box--2"></div>
+              <div class="cgallery__box cgallery__box--3"></div>
+            </div>
+            <div class="cgallery__map">
+              <div class="map__pin"></div>
+              <p class="map__label">Sweet Store — City Centre</p>
+            </div>
+          </div>
+          <div class="contact__info">
+            <div class="info__block">
+              <h4 class="info__heading">Visit Us</h4>
+              <address>
+                12 Patisserie Lane<br />
+                Sétif, Algeria 19000
+              </address>
+            </div>
+            <div class="info__block">
+              <h4 class="info__heading">Call Us</h4>
+              <p>+213 36 000 111</p>
+              <p>+213 36 000 222</p>
+            </div>
+            <div class="info__block">
+              <h4 class="info__heading">Write to Us</h4>
+              <p>hello@sweetstore.dz</p>
+              <p>orders@sweetstore.dz</p>
+            </div>
+            <div class="info__block">
+              <h4 class="info__heading">Hours</h4>
+              <p>Mon – Fri &nbsp; 07:00 – 20:00</p>
+              <p>Sat – Sun &nbsp; 08:00 – 18:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <p class="footer__logo">Sweet Store</p>
+        <p class="footer__tagline">turn the cake into art</p>
+        <div class="footer__socials">
+          <span class="social-dot"></span>
+          <span class="social-dot"></span>
+          <span class="social-dot"></span>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h5 class="footer__heading">Navigation</h5>
+        <nav class="footer__nav">
+          <a href="#hero">Home</a>
+          <a href="#assortment">Assortment</a>
+          <a href="#about">About</a>
+          <a href="#order">Order</a>
+          <a href="#delivery">Delivery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__col">
+        <h5 class="footer__heading">Contact</h5>
+        <p>12 Patisserie Lane, Sétif</p>
+        <p>+213 36 000 111</p>
+        <p>hello@sweetstore.dz</p>
+        <p>Mon – Sun &nbsp;07:00 – 20:00</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Sweet Store. All rights reserved. Crafted with love.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
